@@ -61,7 +61,7 @@
 | copyprivate      |          Yes            |            Yes | No                    | No             |
 | safelen          |          Yes            |            Yes | Yes                   | No             |
 | linear           |          Yes            |            Yes | Yes                   | No             |
-| aligned          |          Yes            |            Yes | Yes                   | No             |
+| aligned          |          Yes            |            Yes | No                    | No             |
 | simdlen          |          Yes            |            Yes | No                    | No             |
 | uniform          |          Yes            |            Yes | No                    | No             |
 | inbranch         |          Yes            |            Yes | No                    | No             |
