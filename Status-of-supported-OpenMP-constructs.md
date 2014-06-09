@@ -9,8 +9,8 @@
 |omp declare simd  |          **Yes**            |            **Yes** | No                    | No             |
 |omp for simd      |          **Yes**            |            **Yes** | No                    | No             |
 |omp target        |          **Yes**            |            No  | No                    | No             |
-|omp target data   |          No             |            No  | No                    | No             |
-|omp target update  |          No             |            No  | No                    | No             |
+|omp target data   |          **Yes**             |            No  | No                    | No             |
+|omp target update  |          **Yes**             |            No  | No                    | No             |
 |omp declare target |          **Yes**            |            No | No                    | No             |
 |omp teams          |          **Yes**            |            **Yes**| No                    | No             |
 |omp distribute |          **Yes**            |            **Yes**| No                    | No             |
