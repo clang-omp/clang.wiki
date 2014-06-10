@@ -20,7 +20,7 @@
 |omp parallel for|     **Yes**            |            **Yes**| No                    | No             |
 |omp parallel sections|     **Yes**            |            **Yes**| No                    | No             |
 |omp parallel for simd| **Yes**       |            **Yes**| No                    | No             |
-|omp target teams     |          No            |            No| No                    | No             |
+|omp target teams     |          **Yes**            |            No| No                    | No             |
 |omp teams distribute |          No            |            No| No                    | No             |
 |omp teams distribute simd|          No            |        No| No                    | No             |
 |omp target teams distribute |     No            |            No| No                    | No             |
