@@ -21,14 +21,14 @@
 |omp parallel sections|     **Yes**            |            **Yes**| No                    | No             |
 |omp parallel for simd| **Yes**       |            **Yes**| No                    | No             |
 |omp target teams     |          **Yes**            | _Partially_| No                    | No             |
-|omp teams distribute |          No            |            No| No                    | No             |
-|omp teams distribute simd|          No            |        No| No                    | No             |
-|omp target teams distribute |     No            |            No| No                    | No             |
-|omp target teams distribute simd|    No            |        No| No                    | No             |
-|omp teams distribute parallel for| No       |            No| No                    | No             |
-|omp teams distribute parallel for simd| No  |            No| No                    | No             |
-|omp target teams distribute parallel for| No       |     No| No                    | No             |
-|omp target teams distribute parallel for simd| No  |     No| No                 | No             |
+|omp teams distribute |          **Yes**            |      **Yes**| No                    | No             |
+|omp teams distribute simd|          **Yes**            |  **Yes**| No                    | No             |
+|omp target teams distribute |     **Yes**         |  _Partially_| No                    | No             |
+|omp target teams distribute simd|    **Yes**   | _Partially_ | No                    | No             |
+|omp teams distribute parallel for| **Yes**       |     **Yes**| No                    | No             |
+|omp teams distribute parallel for simd| **Yes**  |     **Yes**| No                    | No             |
+|omp target teams distribute parallel for| **Yes** | _Partially_| No                    | No             |
+|omp target teams distribute parallel for simd| **Yes**  |_Partially_| No                 | No             |
 |omp task          |          **Yes**            |            **Yes**| No               | No             |
 |omp taskyield     |          **Yes**            |            **Yes**| No               | No             |
 |omp master     |          **Yes**            |            **Yes**| No                    | No             |
