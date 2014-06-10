@@ -68,8 +68,8 @@
 | notinbranch      |          **Yes**            |            **Yes** | No                    | No             |
 | device           |          **Yes**            |            No  | No                    | No             |
 | map              |          **Yes**            |            No  | No                    | No             |
-| to           |          No            |            No  | No                    | No             |
-| from           |          No            |            No  | No                    | No             |
+| to           |          **Yes**            |            No  | No                    | No             |
+| from           |          **Yes**            |            No  | No                    | No             |
 | num_teams        |          **Yes**            |            **Yes**  | No                    | No             |
 | thread_limit        |          **Yes**            |            **Yes**  | No                    | No             |
 | dist_schedule        |          **Yes**            |            **Yes**  | No                    | No            |
