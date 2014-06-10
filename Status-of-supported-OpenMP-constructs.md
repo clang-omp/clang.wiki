@@ -20,7 +20,7 @@
 |omp parallel for|     **Yes**            |            **Yes**| No                    | No             |
 |omp parallel sections|     **Yes**            |            **Yes**| No                    | No             |
 |omp parallel for simd| **Yes**       |            **Yes**| No                    | No             |
-|omp target teams     |          **Yes**            |            No| No                    | No             |
+|omp target teams     |          **Yes**            | _Partially_| No                    | No             |
 |omp teams distribute |          No            |            No| No                    | No             |
 |omp teams distribute simd|          No            |        No| No                    | No             |
 |omp target teams distribute |     No            |            No| No                    | No             |
@@ -66,10 +66,10 @@
 | uniform          |          **Yes**            |            **Yes** | No                    | No             |
 | inbranch         |          **Yes**            |            **Yes** | No                    | No             |
 | notinbranch      |          **Yes**            |            **Yes** | No                    | No             |
-| device           |          **Yes**            |            No  | No                    | No             |
-| map              |          **Yes**            |            No  | No                    | No             |
-| to           |          **Yes**            |            No  | No                    | No             |
-| from           |          **Yes**            |            No  | No                    | No             |
+| device           |          **Yes**            |    _Partially_  | No                    | No             |
+| map              |          **Yes**            |   _Partially_  | No                    | No             |
+| to           |          **Yes**            |   _Partially_  | No                    | No             |
+| from           |          **Yes**            |  _Partially_  | No                    | No             |
 | num_teams        |          **Yes**            |            **Yes**  | No                    | No             |
 | thread_limit        |          **Yes**            |            **Yes**  | No                    | No             |
 | dist_schedule        |          **Yes**            |            **Yes**  | No                    | No            |
