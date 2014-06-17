@@ -51,7 +51,7 @@
 | firstprivate     |          **Yes**            |            **Yes** | **Yes**             | No             |
 | shared           |          **Yes**            |            **Yes** | **Yes**             | No             |
 | copyin           |          **Yes**            |            **Yes** | **Yes**             | No             |
-| reduction        |          **Yes**            |            **Yes** | No                | No             |
+| reduction        |          **Yes**            |            **Yes** | **Yes**             | No             |
 | proc_bind        |          **Yes**            |            **Yes** | **Yes**             | No             |
 | lastprivate      |          **Yes**            |            **Yes** | No               | No             |
 | schedule         |          **Yes**            |            **Yes** | No                | No             |
