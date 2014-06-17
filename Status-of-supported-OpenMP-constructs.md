@@ -53,9 +53,9 @@
 | copyin           |          **Yes**            |            **Yes** | **Yes**             | No             |
 | reduction        |          **Yes**            |            **Yes** | **Yes**             | No             |
 | proc_bind        |          **Yes**            |            **Yes** | **Yes**             | No             |
-| lastprivate      |          **Yes**            |            **Yes** | No               | No             |
+| lastprivate      |          **Yes**            |            **Yes** | **Yes**          | No             |
 | schedule         |          **Yes**            |            **Yes** | No                | No             |
-| collapse         |          **Yes**            |            **Yes** | No                 | No             |
+| collapse         |          **Yes**            |            **Yes** | **Yes**            | No             |
 | ordered          |          **Yes**            |            **Yes** | No               | No             |
 | nowait           |          **Yes**            |            **Yes** | No                | No             |
 | copyprivate      |          **Yes**            |            **Yes** | No                 | No             |
