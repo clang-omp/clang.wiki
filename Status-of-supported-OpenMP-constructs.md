@@ -1,7 +1,7 @@
 | Pragmas          | Parsing/Sema (GitHub)   |CodeGen (GitHub)|Parsing/Sema (Trunk)   | CodeGen (Trunk)|
 |:-----------------|:-----------------------:|:--------------:|:---------------------:|:--------------:|
 |omp parallel      |          **Yes**            |            **Yes** | **Yes**       | _Partially_      | 
-|omp for           |          **Yes**            |            **Yes** | No                 | No             |
+|omp for           |          **Yes**            |            **Yes** | **Yes**            | No             |
 |omp sections      |          **Yes**            |            **Yes** | No                 | No             |
 |omp section       |          **Yes**            |            **Yes** | No                 | No             |
 |omp single        |          **Yes**            |            **Yes** | No                 | No             |
