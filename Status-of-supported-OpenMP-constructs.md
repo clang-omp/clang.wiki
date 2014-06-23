@@ -54,10 +54,10 @@
 | reduction        |          **Yes**            |            **Yes** | **Yes**             | No             |
 | proc_bind        |          **Yes**            |            **Yes** | **Yes**             | No             |
 | lastprivate      |          **Yes**            |            **Yes** | **Yes**          | No             |
-| schedule         |          **Yes**            |            **Yes** | No                | No             |
+| schedule         |          **Yes**            |            **Yes** | **Yes**           | No             |
 | collapse         |          **Yes**            |            **Yes** | **Yes**            | No             |
-| ordered          |          **Yes**            |            **Yes** | No               | No             |
-| nowait           |          **Yes**            |            **Yes** | No                | No             |
+| ordered          |          **Yes**            |            **Yes** | **Yes**          | No             |
+| nowait           |          **Yes**            |            **Yes** | **Yes**           | No             |
 | copyprivate      |          **Yes**            |            **Yes** | No                 | No             |
 | safelen          |          **Yes**            |            **Yes** | **Yes**             | No             |
 | linear           |          **Yes**            |            **Yes** | **Yes**             | No             |
