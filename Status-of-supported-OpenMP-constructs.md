@@ -2,9 +2,9 @@
 |:-----------------|:-----------------------:|:--------------:|:---------------------:|:--------------:|
 |omp parallel      |          **Yes**            |            **Yes** | **Yes**       | _Partially_      | 
 |omp for           |          **Yes**            |            **Yes** | **Yes**            | No             |
-|omp sections      |          **Yes**            |            **Yes** | No                 | No             |
-|omp section       |          **Yes**            |            **Yes** | No                 | No             |
-|omp single        |          **Yes**            |            **Yes** | No                 | No             |
+|omp sections      |          **Yes**            |            **Yes** | **Yes**            | No             |
+|omp section       |          **Yes**            |            **Yes** | **Yes**            | No             |
+|omp single        |          **Yes**            |            **Yes** | **Yes**            | No             |
 |omp simd          |          **Yes**            |            **Yes** | **Yes**           | _Partially_      |
 |omp declare simd  |          **Yes**            |            **Yes** | No                 | No             |
 |omp for simd      |          **Yes**            |            **Yes** | No                 | No             |
@@ -17,8 +17,8 @@
 |omp distribute simd|          **Yes**            |            **Yes**| No                 | No             |
 |omp distribute parallel for|     **Yes**            |            **Yes**| No               | No             |
 |omp distribute parallel for simd| **Yes**       |            **Yes**| No                 | No             |
-|omp parallel for|     **Yes**            |            **Yes**| No                    | No             |
-|omp parallel sections|     **Yes**            |            **Yes**| No                    | No             |
+|omp parallel for|     **Yes**            |            **Yes**| **Yes**               | No             |
+|omp parallel sections|     **Yes**            |            **Yes**| **Yes**               | No             |
 |omp parallel for simd| **Yes**       |            **Yes**| No                    | No             |
 |omp target teams     |          **Yes**            | _Partially_| No                    | No             |
 |omp teams distribute |          **Yes**            |      **Yes**| No                    | No             |
