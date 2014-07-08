@@ -58,7 +58,7 @@
 | collapse         |          **Yes**            |            **Yes** | **Yes**            | No             |
 | ordered          |          **Yes**            |            **Yes** | **Yes**          | No             |
 | nowait           |          **Yes**            |            **Yes** | **Yes**           | No             |
-| copyprivate      |          **Yes**            |            **Yes** | No                 | No             |
+| copyprivate      |          **Yes**            |            **Yes** | **Yes**            | No             |
 | safelen          |          **Yes**            |            **Yes** | **Yes**             | No             |
 | linear           |          **Yes**            |            **Yes** | **Yes**             | No             |
 | aligned          |          **Yes**            |            **Yes** | No                | No             |
