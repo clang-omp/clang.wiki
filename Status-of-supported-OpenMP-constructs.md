@@ -29,7 +29,7 @@
 |omp teams distribute parallel for simd| **Yes**  |     **Yes**| No                    | No             |
 |omp target teams distribute parallel for| **Yes** | _Partially_| No                    | No             |
 |omp target teams distribute parallel for simd| **Yes**  |_Partially_| No                 | No             |
-|omp task          |          **Yes**            |            **Yes**| No               | No             |
+|omp task          |          **Yes**            |            **Yes**| **Yes**           | No             |
 |omp taskyield     |          **Yes**            |            **Yes**| No               | No             |
 |omp master     |          **Yes**            |            **Yes**| No                    | No             |
 |omp critical     |          **Yes**            |            **Yes**| No                    | No             |
