@@ -30,11 +30,11 @@
 |omp target teams distribute parallel for| **Yes** | _Partially_| No                    | No             |
 |omp target teams distribute parallel for simd| **Yes**  |_Partially_| No                 | No             |
 |omp task          |          **Yes**            |            **Yes**| **Yes**           | No             |
-|omp taskyield     |          **Yes**            |            **Yes**| No               | No             |
-|omp master     |          **Yes**            |            **Yes**| No                    | No             |
+|omp taskyield     |          **Yes**            |            **Yes**| **Yes**           | No             |
+|omp master     |          **Yes**            |            **Yes**| **Yes**               | No             |
 |omp critical     |          **Yes**            |            **Yes**| No                    | No             |
-|omp barrier     |          **Yes**            |            **Yes**| No                    | No             |
-|omp taskwait     |          **Yes**            |            **Yes**| No                    | No             |
+|omp barrier     |          **Yes**            |            **Yes**| **Yes**               | No             |
+|omp taskwait     |          **Yes**            |            **Yes**| **Yes**               | No             |
 |omp taskgroup     |          **Yes**            |            **Yes**| No               | No             |
 |omp atomic     |          **Yes**            |            **Yes**| No                    | No             |
 |omp flush     |          **Yes**            |            **Yes**| No                    | No             |
@@ -73,7 +73,7 @@
 | num_teams        |          **Yes**            |            **Yes**  | No                | No             |
 | thread_limit        |          **Yes**            |            **Yes**  | No              | No             |
 | dist_schedule        |          **Yes**            |            **Yes**  | No             | No            |
-| final        |          **Yes**            |            **Yes**  | No                    | No            |
-| untied        |          **Yes**            |            **Yes**  | No                    | No            |
-| mergeable        |          **Yes**            |            **Yes**  | No               | No            |
+| final        |          **Yes**            |            **Yes**  | **Yes**                 | No            |
+| untied        |          **Yes**            |            **Yes**  | **Yes**               | No            |
+| mergeable        |          **Yes**            |            **Yes**  | **Yes**           | No            |
 | depend        |          **Yes**            |            **Yes**  | No                    | No            |
