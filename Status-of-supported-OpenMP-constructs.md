@@ -32,12 +32,12 @@
 |omp task          |          **Yes**            |            **Yes**| **Yes**           | No             |
 |omp taskyield     |          **Yes**            |            **Yes**| **Yes**           | No             |
 |omp master     |          **Yes**            |            **Yes**| **Yes**               | No             |
-|omp critical     |          **Yes**            |            **Yes**| No                    | No             |
+|omp critical     |          **Yes**            |            **Yes**| **Yes**               | No             |
 |omp barrier     |          **Yes**            |            **Yes**| **Yes**               | No             |
 |omp taskwait     |          **Yes**            |            **Yes**| **Yes**               | No             |
 |omp taskgroup     |          **Yes**            |            **Yes**| No               | No             |
 |omp atomic     |          **Yes**            |            **Yes**| No                    | No             |
-|omp flush     |          **Yes**            |            **Yes**| No                    | No             |
+|omp flush     |          **Yes**            |            **Yes**| **Yes**                | No             |
 |omp ordered     |          **Yes**            |            **Yes**| No                    | No             |
 |omp cancel     |          **Yes**            |            **Yes**| No                    | No             |
 |omp cancellation point   |    **Yes**            |            **Yes**| No             | No             |
