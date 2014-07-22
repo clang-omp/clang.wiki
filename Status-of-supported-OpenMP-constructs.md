@@ -41,7 +41,7 @@
 |omp ordered     |          **Yes**            |            **Yes**| **Yes**                | No             |
 |omp cancel     |          **Yes**            |            **Yes**| No                    | No             |
 |omp cancellation point   |    **Yes**            |            **Yes**| No             | No             |
-|omp threadprivate   |    **Yes**            |            **Yes**| No                    | No             |
+|omp threadprivate   |    **Yes**            |            **Yes**| **Yes**                 | No             |
 |omp declare reduction   |    **Yes**            |            **Yes**| No                | No             |
 | **---Clauses---**|                         |                |                    |                |
 | if               |          **Yes**            |            **Yes** | **Yes**             | No             |
