@@ -38,7 +38,7 @@
 |omp taskgroup     |          **Yes**            |            **Yes**| No               | No             |
 |omp atomic     |          **Yes**            |            **Yes**| No                    | No             |
 |omp flush     |          **Yes**            |            **Yes**| **Yes**                | No             |
-|omp ordered     |          **Yes**            |            **Yes**| No                    | No             |
+|omp ordered     |          **Yes**            |            **Yes**| **Yes**                | No             |
 |omp cancel     |          **Yes**            |            **Yes**| No                    | No             |
 |omp cancellation point   |    **Yes**            |            **Yes**| No             | No             |
 |omp threadprivate   |    **Yes**            |            **Yes**| No                    | No             |
