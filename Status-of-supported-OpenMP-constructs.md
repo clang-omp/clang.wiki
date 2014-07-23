@@ -1,4 +1,4 @@
-| Pragmas          | Parsing/Sema (GitHub)   |CodeGen (GitHub)|Parsing/Sema (Trunk)   | CodeGen (Trunk)|
+| Pragmas          | Parsing/Sema (GitHub)   |CodeGen (GitHub)|Parsing/Sema (3.5)   | CodeGen (3.5)|
 |:-----------------|:-----------------------:|:--------------:|:---------------------:|:--------------:|
 |omp parallel      |          **Yes**            |            **Yes** | **Yes**       | _Partially_      | 
 |omp for           |          **Yes**            |            **Yes** | **Yes**            | No             |
