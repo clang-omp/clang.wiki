@@ -40,8 +40,8 @@
 |omp flush     |          **Yes**            |            **Yes**| **Yes**                | **Yes**           |
 |omp ordered     |          **Yes**            |            **Yes**| **Yes**                | No             |
 |omp cancel     |          **Yes**            |            **Yes**| No                    | No             |
-|omp cancellation point   |    **Yes**            |            **Yes**| No             | **Yes**          |
-|omp threadprivate   |    **Yes**            |            **Yes**| **Yes**                 | No             |
+|omp cancellation point   |    **Yes**            |            **Yes**| No             | No          |
+|omp threadprivate   |    **Yes**            |            **Yes**| **Yes**                 | **Yes**           |
 |omp declare reduction   |    **Yes**            |            **Yes**| No                | No             |
 | **---Clauses---**|                         |                |                    |                |
 | if               |          **Yes**            |            **Yes** | **Yes**             | **Yes**           |
