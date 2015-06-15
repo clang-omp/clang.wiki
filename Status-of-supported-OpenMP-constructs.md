@@ -73,7 +73,7 @@
 | num_teams        |          **Yes**            |            **Yes**  | No                | No             |
 | thread_limit        |          **Yes**            |            **Yes**  | No              | No             |
 | dist_schedule        |          **Yes**            |            **Yes**  | No             | No            |
-| final        |          **Yes**            |            **Yes**  | **Yes**                 | No            |
-| untied        |          **Yes**            |            **Yes**  | **Yes**               | No            |
-| mergeable        |          **Yes**            |            **Yes**  | **Yes**           | No            |
-| depend        |          **Yes**            |            **Yes**  | No                    | No            |
+| final        |          **Yes**            |            **Yes**  | **Yes**                 | **Yes**         |
+| untied        |          **Yes**            |            **Yes**  | **Yes**               | **Yes**     |
+| mergeable        |          **Yes**            |            **Yes**  | **Yes**           | **Yes**      |
+| depend        |          **Yes**            |            **Yes**  | No                    | **Yes**       |
