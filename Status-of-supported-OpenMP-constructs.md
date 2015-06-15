@@ -58,7 +58,7 @@
 | collapse         |          **Yes**            |            **Yes** | **Yes**            | **Yes**         |
 | ordered          |          **Yes**            |            **Yes** | **Yes**          | **Yes**        |
 | nowait           |          **Yes**            |            **Yes** | **Yes**           | **Yes**       |
-| copyprivate      |          **Yes**            |            **Yes** | **Yes**            | No             |
+| copyprivate      |          **Yes**            |            **Yes** | **Yes**            | **Yes**         |
 | safelen          |          **Yes**            |            **Yes** | **Yes**             | **Yes**          |
 | linear           |          **Yes**            |            **Yes** | **Yes**             | **Yes**       |
 | aligned          |          **Yes**            |            **Yes** | **Yes**                | **Yes**        |
@@ -76,4 +76,4 @@
 | final        |          **Yes**            |            **Yes**  | **Yes**                 | **Yes**         |
 | untied        |          **Yes**            |            **Yes**  | **Yes**               | **Yes**     |
 | mergeable        |          **Yes**            |            **Yes**  | **Yes**           | **Yes**      |
-| depend        |          **Yes**            |            **Yes**  | No                    | **Yes**       |
+| depend        |          **Yes**            |            **Yes**  | No                    | No          |
